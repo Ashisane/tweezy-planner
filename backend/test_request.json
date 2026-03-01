@@ -1,0 +1,9 @@
+{
+  "message": "I want to build abs this month",
+  "user_id": "test-user-123",
+  "context": {
+    "tasks_count": 0,
+    "goals_count": 0,
+    "is_paid_user": false
+  }
+}
