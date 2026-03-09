@@ -1,0 +1,48 @@
+{
+  "expo": {
+    "name": "Tweezy",
+    "slug": "tweezy-mvp",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "scheme": "tweezy",
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.tweezy.mvp",
+      "infoPlist": {
+        "NSMicrophoneUsageDescription": "Allow Tweezy to use voice input.",
+        "NSSpeechRecognitionUsageDescription": "Allow Tweezy to convert speech to text."
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#F1ECC3"
+      },
+      "package": "com.tweezy.mvp",
+      "permissions": [
+        "android.permission.RECORD_AUDIO"
+      ]
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-speech-recognition",
+        {
+          "microphonePermission": "Allow Tweezy to use voice input.",
+          "speechRecognitionPermission": "Allow Tweezy to convert speech to text."
+        }
+      ]
+    ],
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "bf8f9597-96cf-4a77-8a09-13f943c24025"
+      }
+    }
+  }
+}

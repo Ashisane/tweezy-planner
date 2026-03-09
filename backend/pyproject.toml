@@ -1,0 +1,24 @@
+[tool.poetry]
+name = "tweezy-backend"
+version = "0.1.0"
+description = ""
+authors = ["Ashisane <ash.cpin@gmail.com>"]
+readme = "README.md"
+
+[tool.poetry.dependencies]
+python = "^3.11"
+fastapi = "^0.128.0"
+uvicorn = {extras = ["standard"], version = "^0.40.0"}
+pydantic-settings = "^2.12.0"
+python-dotenv = "^1.2.1"
+supabase = "^2.27.2"
+httpx = "^0.28.1"
+groq = "^1.0.0"
+google-auth = "^2.48.0"
+google-auth-httplib2 = "^0.3.0"
+google-auth-oauthlib = "^1.2.4"
+
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"

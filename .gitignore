@@ -1,0 +1,56 @@
+# Node / React Native / Expo
+node_modules/
+npm-debug.log
+yarn-error.log
+yarn-debug.log
+.expo/
+dist/
+build/
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
+*.orig.*
+project.xcworkspace
+
+# Python / Poetry / Backend
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.coverage
+htmlcov/
+.venv/
+venv/
+ENV/
+env/
+.tox/
+.nox/
+poetry.lock
+# (Uncomment the line above if you don't want to commit poetry.lock)
+
+# Environment variables (CRITICAL)
+.env
+.env.*
+!.env.example
+.env.local
+
+# IDEs / OS / Misc
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.swo
+.agent/
+.agents/
+_agent/
+_agents/
+.gemini/
+.cursorrules
+
+# Vercel / Next.js / Supabase (if local)
+.vercel/
+supabase/.temp/
+supabase/.branches/
